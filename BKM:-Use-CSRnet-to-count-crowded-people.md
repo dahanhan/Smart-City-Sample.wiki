@@ -6,6 +6,8 @@ It’s a frequently question to know how many persons in an area, indoor or outd
 
 CSRnet chooses VGG-16 as the front-end, which output size is 1/8 of the original input size. Then dilated convolution layers is used as the back-end for extracting deeper information and generating a heatmap which keeps the same size of the front-end. At the final stage, a bilinear interpolation with factor of 8 is used for scaling and make the output have the same resolution of the input size.
  
+[[images/crowd_counting.png]]
+
 The above image shows the CSRnet on three images from ShanghaiTech dataset. The first line is the original images, the second line is the ground truth of the dataset of each image, and the third line is the CSRnet output heatmap. The darker pixel indicates the denser crowded people. 
 To count the whole person number, sum all data of the output matrix of the model. 
 
