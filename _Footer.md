@@ -1,0 +1,1 @@
+Powered by Open Visual Cloud [media and analytics software stacks](https://github.com/OpenVisualCloud/Dockerfiles). 
